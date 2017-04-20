@@ -1,6 +1,7 @@
-``
+```c
 void main ()
 {
     return 0;
 }
-``Welcome to the RPGSample wiki!
+```
+Welcome to the RPGSample wiki!
